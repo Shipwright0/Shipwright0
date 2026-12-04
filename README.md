@@ -1,4 +1,11 @@
-## Hi there 👋
+I am a Water Resources Engineer located in coastal Texas.
+
+## Focus Areas
+
+## Technology and Tools
+### Programming and Data
+![Python](https://shields.io)
+
 
 <!--
 **Shipwright0/Shipwright0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
